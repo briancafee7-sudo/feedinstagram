@@ -1,0 +1,70 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    position: relative; /* necesario para posicionar el logo */
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+header .logo {
+    width: 40px; /* tamaño del logo */
+    position: absolute;
+    right: 620px; /* separación del borde derecho */
+    top: 50%;
+    transform: translateY(-50%); /* lo centra verticalmente */
+}
+
+header .logo-left {
+    width: 40px;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+header .logo-right-edge {
+    width: 40px;
+    position: absolute;
+    right: 20px; /* extremo derecho */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+.post {
+    background: white;
+    width: 500px;
+    margin: 30px auto; /* ← margen entre posts */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.post img {
+    width: 100%;
+    height: auto; /* ← mantiene proporción, NO deforma */
+    display: block;
+}
+
+.post p {
+    padding: 15px;
+    margin: 0;
+    line-height: 1.4;
+}
